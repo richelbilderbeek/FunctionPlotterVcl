@@ -8,5 +8,4 @@ FunctionPlotter (VCL) is one of [Richèl Bilderbeek's tools](https://richelbilde
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/FunctionPlotterVcl)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
